@@ -4,6 +4,8 @@ A seated VR horror experience by **v01D Games**, for Quest 3 and Pico 4. It also
 
 A storm, a couch, a television, and a phone that's ringing. You never leave your seat, but the night drags you through the woods, to the bottom of the sea, onto an alien operating table, into a basement with a man in a sack, and into a bed floating on a painted sea, before it brings you home. About 25 minutes.
 
+Play It https://pearce31.github.io/Don-t-Get-Up-/
+
 > **Warning: extremely intense.** Flashing lights, sudden loud sounds, screaming, blood, torture (it always cuts away before anything touches you), possessed people, deep water and creatures that lunge at you, an alien abduction, a figure at the foot of your bed, and a demon. The world moves around you while you sit, which can cause motion sickness in VR. Not for children. Do not play if you have photosensitive epilepsy.
 
 ## How to play
